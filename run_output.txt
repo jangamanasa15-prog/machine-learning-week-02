@@ -1,0 +1,40 @@
+STUDY-TIME STATISTICS
+mean: 2.8125
+median: 2.7500
+population_variance: 1.5586
+sample_variance: 1.7812
+population_std_dev: 1.2484
+sample_std_dev: 1.3346
+dot_product_[1,2,3]·[4,5,6]: 32.0000
+sample_covariance_study_hours_quiz_marks: 21.3036
+pearson_correlation: 0.9950
+\nOUTLIER TEST (5.0 replaced by 25.0)
+mean: 5.3125
+median: 2.7500
+population_variance: 56.2461
+sample_variance: 64.2812
+\nCONSTANT VECTOR TEST
+constant_values: [5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0]
+population_std_dev: 0.0000
+correlation_with_quiz_marks: undefined (zero standard deviation)
+\nGRADIENT DESCENT learning_rate=0.01
+final_weight: 2.602141
+initial_loss: 9.000000
+final_loss: 0.1582915195
+\nGRADIENT DESCENT learning_rate=0.1
+final_weight: 3.000000
+initial_loss: 9.000000
+final_loss: 0.0000000000
+\nSaved plot and dataset in: /mnt/data/week-02/outputs
+
+STDERR:
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
